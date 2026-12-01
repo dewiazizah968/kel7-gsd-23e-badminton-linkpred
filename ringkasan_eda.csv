@@ -1,0 +1,17 @@
+,,MS,WS
+jaringan,simpul,2991.0,1849.0
+jaringan,busur_unik,19629.0,13865.0
+jaringan,density_%,0.44,0.81
+jaringan,sparsity_%,99.56,99.19
+jaringan,degree_rata2,13.13,15.0
+jaringan,degree_median,3.0,4.0
+jaringan,degree_p90,35.0,47.0
+jaringan,degree_maks,229.0,197.0
+jaringan,komponen_terhubung,4.0,1.0
+jaringan,simpul_di_komponen_terbesar_%,99.8,100.0
+jaringan,clustering_rata2,0.09,0.11
+jaringan,diameter,9.0,10.0
+outlier degree,batas_IQR,23.5,31.0
+outlier degree,pemain_di_atas_batas,397.0,266.0
+outlier degree,pemain_di_atas_batas_%,13.27,14.39
+outlier degree,pemain_dengan_1_lawan_%,28.08,26.01

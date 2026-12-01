@@ -1,0 +1,29 @@
+name_kaggle,n_matches,status,qid,cand_qids,wikidata_label,birth_year,first_match,last_match,age_first,age_last,n_names_same_qid
+JONG SOO HWANG,35,matched,Q16749650,,Hwang Jong-soo,1988,2010-01-12,2017-11-29,22,29,2
+KIM Ye Ji,25,matched,Q28868859,,Kim Ye-ji,1994,2010-11-23,2016-12-07,16,22,2
+DENG Joy Xuan [77627],18,id_variant_same_qid,,Q404501,,,2018-04-11,2018-09-22,,,
+Andrew SUSANTO,16,matched,Q27906036,,Andrew Susanto,1996,2013-09-25,2018-09-18,17,22,2
+Mathew FOGARTY,13,matched,Q1123704,,Mathew Fogarty,1956,2008-07-08,2020-02-18,52,64,1
+Dean SCHOPPE,7,matched,Q1181125,,Dean Schoppe,1956,2008-07-08,2017-07-19,52,61,1
+Ye Ji KIM,6,matched,Q28868859,,Kim Ye-ji,1994,2015-11-03,2018-11-27,21,24,2
+Andy Hartono TANDAPUTRA,5,matched,Q15720138,,Andi Hartono,1989,2008-11-05,2010-03-04,19,21,2
+SOO HWANG Jong,4,matched,Q16749650,,Hwang Jong-soo,1988,2008-07-24,2008-07-26,20,20,2
+ZHANG Ning [88480],4,id_variant_same_qid,,Q197267,,,2025-03-11,2025-03-12,,,
+Ye Min AUNG,4,matched,Q27914474,,Ye Min Aung,1992,2012-06-05,2012-07-12,20,20,2
+Nathan DAVID,4,matched,Q27893576,,Nathan David,1989,2009-07-22,2012-04-04,20,23,2
+YEUNG Nga Ting,4,matched,Q24087893,,Yeung Nga Ting,1998,2007-11-20,2008-11-24,9,10,1
+LEE Sang Min,3,matched,Q58008309,,Lee Sang-min,1999,2015-11-03,2016-12-06,16,17,2
+Suneeta KHARE,3,matched,Q65558319,,Suneeta Khare,1966,2010-07-13,2012-07-11,44,46,1
+david NATHAN,2,matched,Q27893576,,Nathan David,1989,2008-07-24,2008-07-25,19,19,2
+SUSANTO Andrew,2,matched,Q27906036,,Andrew Susanto,1996,2009-07-07,2010-07-19,13,14,2
+Sang Min LEE,2,matched,Q58008309,,Lee Sang-min,1999,2014-11-04,2014-11-04,15,15,2
+Mia NIELSEN,1,matched,Q1926558,,Mia Nielsen,1987,2009-10-20,2009-10-20,22,22,2
+Nicky Yemin AUNG,1,matched,Q27914474,,Ye Min Aung,1992,2022-09-27,2022-09-27,30,30,2
+Hartono ANDI,1,matched,Q15720138,,Andi Hartono,1989,2008-06-17,2008-06-17,19,19,2
+Audrey Chaillou,1,matched,Q27887557,,Audrey Chaillou,1988,2010-11-02,2010-11-02,22,22,2
+Erik NILSSON,1,matched,Q63218234,,Erik Nilsson,1967,2013-07-17,2013-07-17,46,46,1
+Audrey CHAILLOU,1,matched,Q27887557,,Audrey Chaillou,1988,2013-10-22,2013-10-22,25,25,2
+Jian WANG,1,matched,Q27869901,,Wang Jian,1965,2015-04-28,2015-04-28,50,50,1
+Mia SEJR NIELSEN,1,matched,Q1926558,,Mia Nielsen,1987,2007-10-23,2007-10-23,20,20,2
+Jorge RODRIGUEZ,1,matched,Q27574431,,Jorge Rodríguez,1965,2015-12-15,2015-12-15,50,50,1
+LU Yi [86764],1,id_variant_same_qid,,Q1872763,,,2023-03-14,2023-03-14,,,
