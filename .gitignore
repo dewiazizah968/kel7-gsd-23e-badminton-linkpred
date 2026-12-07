@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+.pytest_cache/
 .venv/
 venv/
 env/
@@ -17,3 +18,9 @@ kaggle.json
 
 # Large / temporary files
 *.zip
+data_eda/
+
+# Modelling artefacts (regenerate with the notebooks; share large files via Drive)
+dataset_temporal/
+checkpoints/
+*.pt

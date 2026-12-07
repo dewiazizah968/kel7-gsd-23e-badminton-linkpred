@@ -1,8 +1,19 @@
+# --- data, EDA ---
 pandas
 numpy
+scipy
 matplotlib
 seaborn
 networkx
 requests
 kagglehub
+pyarrow
 ipykernel
+
+# --- modelling ---
+scikit-learn
+torch
+torch_geometric
+
+# --- tests ---
+pytest
