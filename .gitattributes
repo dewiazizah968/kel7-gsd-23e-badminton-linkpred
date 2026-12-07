@@ -1,0 +1,9 @@
+# Normalise line endings so Windows/macOS/Linux checkouts do not show every file as modified.
+* text=auto eol=lf
+
+# Binary files: never touch
+*.png  binary
+*.jpg  binary
+*.zip  binary
+*.pt   binary
+*.parquet binary
