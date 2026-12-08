@@ -48,6 +48,16 @@ PAIR_FEATURES = [            # decoder input + Logistic Regression, 5 features
 EXTRA_PAIR_FEATURES = ["laga_90hari"]
 USE_EXTRA_PAIR_FEATURES = False
 
+# ---------------------------------------------------------------- preprocessing
+# Continuous node & pair -> standardise
+CONTINUOUS_NODE_FEATURES = [
+    "degree", "total_matches", "win_rate", 
+    "avg_opponent_degree", "age_at_cutoff",
+]
+CONTINUOUS_PAIR_FEATURES = ["match_count", "days_since_last_meeting", "abs_win_rate_diff"]
+BINARY_NODE_FEATURES = ["age_missing"]
+BINARY_PAIR_FEATURES = ["same_home_country", "home_country_unknown"]
+
 LOG1P_FEATURES = ["degree", "total_matches", "match_count"]   # log1p, then standardise with TRAIN statistics
 
 # ---------------------------------------------------------------- node merges

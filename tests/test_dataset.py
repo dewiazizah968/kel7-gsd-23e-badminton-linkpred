@@ -123,14 +123,23 @@ def test_positive_counts_per_split_match_proposal(data):
         tot[r["split"]] += r["n_positive"]
     assert tot == {"train": 2810, "val": 541, "test": 1489}
 
-# ---------------------------------------------------------------- hook for Orang 2
-def test_pair_feature_columns_exist_with_or_without_features_module(data):
-    """Passes now (NaN placeholders + warning) and after src/features.py is merged (real values)."""
+# ---------------------------------------------------------------- hook for Orang 2 (pair features)
+def test_pair_features_are_complete_and_valid(data):
+    """All candidate pairs must have complete pair-feature values."""
     m, n, _ = data
-    with warnings.catch_warnings():
-        warnings.simplefilter("ignore")
-        r = build_cutoff(m, n, T)
+    r = build_cutoff(m, n, T, with_pair_features=True)
     p = r["pairs"]
+
+    # Semua fitur pasangan harus tersedia.
     assert all(c in p.columns for c in PAIR_FEATURES)
+
+    # Jumlah kandidat pasangan harus sesuai dengan jumlah active players.
     k = r["n_active"]
     assert len(p) == k * (k - 1) // 2
+
+    # Tidak boleh ada nilai kosong pada fitur pasangan.
+    assert not p[PAIR_FEATURES].isna().any().any()
+
+    # Nilai fitur indikator harus berupa 0 atau 1.
+    for col in ["same_home_country", "home_country_unknown"]:
+        assert set(p[col].unique()).issubset({0, 1})
