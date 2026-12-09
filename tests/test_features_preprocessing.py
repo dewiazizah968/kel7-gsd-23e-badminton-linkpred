@@ -59,7 +59,7 @@ def test_pair_features_values_symmetry_and_unknown_country():
     assert list(ab[PAIR_FEATURES]) == list(ba[PAIR_FEATURES])
 
     assert ac.match_count == 0
-    assert ac.days_since_last_meeting == 0
+    assert ac.days_since_last_meeting == 30
     assert ac.home_country_unknown == 1
     assert ac.same_home_country == 0
 

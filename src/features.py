@@ -38,7 +38,8 @@ def pair_features(m: pd.DataFrame, n: pd.DataFrame, t, pairs: pd.DataFrame) -> p
     hist = pc.reindex(key)
     out["match_count"] = hist.match_count.fillna(0).to_numpy(dtype=float)
     days = (t - pd.to_datetime(hist.last_meeting)).dt.days
-    out["days_since_last_meeting"] = days.fillna(0).to_numpy(dtype=float)
+    max_days = float((t - h.date.min()).days)
+    out["days_since_last_meeting"] = days.fillna(max_days).to_numpy(dtype=float)
 
     # Win rate is calculated per player from their own historical match rows.
     long = pd.concat([

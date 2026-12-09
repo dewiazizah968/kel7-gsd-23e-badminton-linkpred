@@ -13,7 +13,7 @@ from .preprocessing import fit_preprocessor, transform_snapshot, save_stats
 
 EXPECTED_POSITIVE_COUNTS = {"train": 2810, "val": 541, "test": 1489}
 
-def build_all(output_dir=DATASET_DIR, save_parquet=False):
+def build_all(output_dir=DATASET_DIR, save_parquet=True):
     """Build and save all cutoffs that belong to train/val/test.
 
     `used` means a cutoff has at least one positive label and is eligible for
