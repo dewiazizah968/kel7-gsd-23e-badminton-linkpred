@@ -42,8 +42,15 @@ def _record(split, cutoff, positive, base_value):
         "pairs": pairs,
     }
 
+@pytest.mark.parametrize(
+    ("save_parquet", "extension"),
+    [
+        (False, "csv"),
+        (True, "parquet"),
+    ],
+)
 
-def test_build_all_saves_zero_positive_cutoffs_and_uses_train_stats(tmp_path, monkeypatch):
+def test_build_all_saves_zero_positive_cutoffs_and_uses_train_stats(tmp_path, monkeypatch, save_parquet, extension):
     cutoffs = [
         pd.Timestamp("2023-01-31"),  # train, zero positive
         pd.Timestamp("2023-02-28"),  # train, one positive
@@ -70,7 +77,7 @@ def test_build_all_saves_zero_positive_cutoffs_and_uses_train_stats(tmp_path, mo
         {"train": 1, "val": 1, "test": 1},
     )
 
-    summary, stats = builder.build_all(output_dir=tmp_path, save_parquet=False)
+    summary, stats = builder.build_all(output_dir=tmp_path, save_parquet=save_parquet)
 
     # All four cutoffs are written, including the train cutoff with zero positives.
     assert len(summary) == 4
@@ -79,8 +86,8 @@ def test_build_all_saves_zero_positive_cutoffs_and_uses_train_stats(tmp_path, mo
 
     zero_positive_dir = tmp_path / "train" / "2023-01-31"
     assert zero_positive_dir.is_dir()
-    for filename in ("nodes.csv", "edges.csv", "pairs.csv"):
-        assert (zero_positive_dir / filename).is_file()
+    for filename in ("nodes", "edges", "pairs"):
+        assert (zero_positive_dir / f"{filename}.{extension}").is_file()
 
     # All train cutoffs contribute to train-only preprocessing statistics.
     # The node degree values are [9, 10, 1, 2] before log1p.
@@ -90,10 +97,19 @@ def test_build_all_saves_zero_positive_cutoffs_and_uses_train_stats(tmp_path, mo
     # Validation and test are transformed/saved using the same fitted stats.
     for split, cutoff in (("val", "2025-01-31"), ("test", "2025-07-31")):
         folder = tmp_path / split / cutoff
-        assert (folder / "nodes.csv").is_file()
-        assert (folder / "edges.csv").is_file()
-        assert (folder / "pairs.csv").is_file()
 
+    for filename in ("nodes", "edges", "pairs"):
+        assert (folder / f"{filename}.{extension}").is_file()
+
+    # Pastikan file Parquet dapat dibaca kembali.
+    if save_parquet:
+        saved_pairs = pd.read_parquet(
+            tmp_path / "train" / "2023-02-28" / "pairs.parquet"
+        )
+
+        assert len(saved_pairs) == 1
+        assert saved_pairs["label"].sum() == 1
+    
     assert (tmp_path / "preprocessing_stats.json").is_file()
     saved_stats = json.loads((tmp_path / "preprocessing_stats.json").read_text())
     assert saved_stats["fit_split"] == "train"
