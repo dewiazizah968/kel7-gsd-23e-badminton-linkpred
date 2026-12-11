@@ -24,3 +24,8 @@ data_eda/
 dataset_temporal/
 checkpoints/
 *.pt
+
+# Hasil eksperimen GraphSAGE
+results_graphsage/*_validation.csv
+results_graphsage/*_test.csv
+results_graphsage/*_best.csv
