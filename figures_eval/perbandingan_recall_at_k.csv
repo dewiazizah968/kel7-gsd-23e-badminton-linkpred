@@ -1,0 +1,37 @@
+cakupan,model,K,precision_at_K,recall_at_K,n_cutoff,recall_acak
+"semua kandidat, semua positif",Logistic Regression,10,0.07999999999999999,0.004460672254677842,10,
+"semua kandidat, semua positif",Logistic Regression,25,0.09200000000000001,0.01613058078856765,10,
+"semua kandidat, semua positif",Logistic Regression,50,0.06600000000000002,0.026267953496729234,10,
+"semua kandidat, semua positif",Logistic Regression,100,0.067,0.04710566134072918,10,
+"semua kandidat, semua positif",Logistic Regression,200,0.0655,0.09112043783343851,10,
+"semua kandidat, semua positif",Logistic Regression,500,0.045399999999999996,0.15438235822531782,10,
+"semua kandidat, hanya pertemuan pertama",Logistic Regression,10,0.0,0.0,10,
+"semua kandidat, hanya pertemuan pertama",Logistic Regression,25,0.0,0.0,10,
+"semua kandidat, hanya pertemuan pertama",Logistic Regression,50,0.0,0.0,10,
+"semua kandidat, hanya pertemuan pertama",Logistic Regression,100,0.0,0.0,10,
+"semua kandidat, hanya pertemuan pertama",Logistic Regression,200,0.0,0.0,10,
+"semua kandidat, hanya pertemuan pertama",Logistic Regression,500,0.0,0.0,10,
+"kandidat belum pernah bertemu, pertemuan pertama",Logistic Regression,100,0.003,0.003850806451612903,10,0.0017266534865450528
+"kandidat belum pernah bertemu, pertemuan pertama",Logistic Regression,250,0.0032,0.007821103481315874,10,0.004316633716362632
+"kandidat belum pernah bertemu, pertemuan pertama",Logistic Regression,500,0.004200000000000001,0.020638962054562733,10,0.008633267432725264
+"kandidat belum pernah bertemu, pertemuan pertama",Logistic Regression,1000,0.004100000000000001,0.03992091292487297,10,0.017266534865450527
+"kandidat belum pernah bertemu, pertemuan pertama",Logistic Regression,2500,0.003,0.07273401225008709,10,0.04316633716362632
+"kandidat belum pernah bertemu, pertemuan pertama",Logistic Regression,5000,0.00364,0.18323210016202024,10,0.08633267432725264
+"semua kandidat, semua positif",GraphSAGE,10,0.12000000000000002,0.010556160812023634,10,
+"semua kandidat, semua positif",GraphSAGE,25,0.076,0.015500125435971065,10,
+"semua kandidat, semua positif",GraphSAGE,50,0.08,0.028436936134853374,10,
+"semua kandidat, semua positif",GraphSAGE,100,0.081,0.05667049512786624,10,
+"semua kandidat, semua positif",GraphSAGE,200,0.06999999999999999,0.09793233215063837,10,
+"semua kandidat, semua positif",GraphSAGE,500,0.052000000000000005,0.17940121156931604,10,
+"semua kandidat, hanya pertemuan pertama",GraphSAGE,10,0.0,0.0,10,
+"semua kandidat, hanya pertemuan pertama",GraphSAGE,25,0.0,0.0,10,
+"semua kandidat, hanya pertemuan pertama",GraphSAGE,50,0.0,0.0,10,
+"semua kandidat, hanya pertemuan pertama",GraphSAGE,100,0.0,0.0,10,
+"semua kandidat, hanya pertemuan pertama",GraphSAGE,200,0.0,0.0,10,
+"semua kandidat, hanya pertemuan pertama",GraphSAGE,500,0.0,0.0,10,
+"kandidat belum pernah bertemu, pertemuan pertama",GraphSAGE,100,0.03799999999999999,0.0437380114920919,10,0.0017266534865450528
+"kandidat belum pernah bertemu, pertemuan pertama",GraphSAGE,250,0.0252,0.06987685777665195,10,0.004316633716362632
+"kandidat belum pernah bertemu, pertemuan pertama",GraphSAGE,500,0.0212,0.12066873638195683,10,0.008633267432725264
+"kandidat belum pernah bertemu, pertemuan pertama",GraphSAGE,1000,0.017099999999999997,0.1826618260360276,10,0.017266534865450527
+"kandidat belum pernah bertemu, pertemuan pertama",GraphSAGE,2500,0.01144,0.3055312457894227,10,0.04316633716362632
+"kandidat belum pernah bertemu, pertemuan pertama",GraphSAGE,5000,0.00854,0.45694016745725297,10,0.08633267432725264
