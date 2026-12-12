@@ -1,5 +1,5 @@
 lr,hidden,best_epoch,validation_ap,test_ap,nama,status
 0.001,64,2,0.03622262022771654,0.033403277899816654,graphsage_lr0.001_hidden64,selesai
+0.001,32,13,0.03609401717335769,0.0381782550131183,graphsage_lr0.001_hidden32,selesai
+0.01,32,7,0.03405882795134822,0.03202762314147644,graphsage_lr0.01_hidden32,selesai
 0.01,64,7,0.03290808593329543,0.02953510768754917,graphsage_lr0.01_hidden64,selesai
-0.01,32,,,,,belum dijalankan
-0.001,32,,,,,belum dijalankan
