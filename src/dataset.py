@@ -105,7 +105,6 @@ def _attach_pair_features(pairs, m, n, t):
     pf = pair_features(m, n, t, pairs[["u", "v"]])
     return pairs.merge(pf[["u", "v"] + PAIR_FEATURES], on=["u", "v"], how="left", validate="one_to_one")
 
-
 # ------------------------------------------------------------------ main entry point
 def build_cutoff(m, n, t, with_pair_features=True):
     """Build graph, node features, candidate pairs and labels at cutoff t. See module docstring."""

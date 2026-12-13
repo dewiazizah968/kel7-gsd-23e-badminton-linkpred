@@ -7,7 +7,6 @@ import pytest
 
 import src.build_temporal as builder
 
-
 def _record(split, cutoff, positive, base_value):
     """Small valid snapshot with feature values that vary across train cutoffs."""
     nodes = pd.DataFrame({

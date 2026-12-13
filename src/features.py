@@ -6,7 +6,6 @@ import pandas as pd
 
 from .config import PAIR_FEATURES
 
-
 def pair_features(m: pd.DataFrame, n: pd.DataFrame, t, pairs: pd.DataFrame) -> pd.DataFrame:
     """Return one row per input pair with the five configured pair features.
 

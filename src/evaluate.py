@@ -16,7 +16,6 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import average_precision_score, precision_recall_fscore_support, roc_auc_score
 
-
 def _per_cutoff(df, fn):
     vals = {}
     for t, g in df.groupby("cutoff"):
@@ -25,14 +24,11 @@ def _per_cutoff(df, fn):
         vals[t] = fn(g.label.to_numpy(), g.score.to_numpy())
     return pd.Series(vals, dtype=float)
 
-
 def ap_per_cutoff(df):
     return _per_cutoff(df, average_precision_score)
 
-
 def auc_per_cutoff(df):
     return _per_cutoff(df, roc_auc_score)
-
 
 def best_f1_threshold(df_val, n_grid=200):
     """Threshold maximising pooled F1 on the validation split (quantile grid of scores)."""
@@ -44,7 +40,6 @@ def best_f1_threshold(df_val, n_grid=200):
         if f > best:
             best, best_t = f, float(th)
     return best_t
-
 
 def evaluate(df, threshold=None):
     """Return a dict of metrics. Pass the validation threshold when evaluating test."""

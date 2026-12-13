@@ -10,7 +10,6 @@ from .data import load_data
 from .dataset import build_cutoff
 from .preprocessing import fit_preprocessor, transform_snapshot, save_stats
 
-
 EXPECTED_POSITIVE_COUNTS = {"train": 2810, "val": 541, "test": 1489}
 
 def build_all(output_dir=DATASET_DIR, save_parquet=True):
@@ -90,7 +89,6 @@ def build_all(output_dir=DATASET_DIR, save_parquet=True):
         )
 
     return summary_df, stats
-
 
 if __name__ == "__main__":
     summary, _ = build_all()
