@@ -1,4 +1,3 @@
-
 import numpy as np
 import pandas as pd
 import pytest
@@ -11,7 +10,6 @@ from src.config import (
     BINARY_NODE_FEATURES,
     BINARY_PAIR_FEATURES,
 )
-
 
 def toy_data():
     m = pd.DataFrame({
@@ -35,7 +33,6 @@ def toy_data():
     })
 
     return m, n
-
 
 def test_pair_features_values_symmetry_and_unknown_country():
     m, n = toy_data()
@@ -66,7 +63,6 @@ def test_pair_features_values_symmetry_and_unknown_country():
     assert ad.home_country_unknown == 0
     assert ad.same_home_country == 0
 
-
 def test_pair_features_ignore_matches_after_cutoff():
     m, n = toy_data()
 
@@ -85,7 +81,6 @@ def test_pair_features_ignore_matches_after_cutoff():
     )
 
     pd.testing.assert_frame_equal(a, b)
-
 
 def make_record(split, cutoff, age, mc):
     nodes = pd.DataFrame({
@@ -120,7 +115,6 @@ def make_record(split, cutoff, age, mc):
         "nodes": nodes,
         "pairs": pairs,
     }
-
 
 def test_preprocessing_fits_train_only_and_transforms_other_splits():
     train = make_record(
@@ -181,7 +175,6 @@ def test_preprocessing_fits_train_only_and_transforms_other_splits():
 
     assert stats["pair_mean"] == stats2["pair_mean"]
     assert stats["pair_std"] == stats2["pair_std"]
-
 
 def test_binary_features_remain_unchanged_after_transform():
     train = make_record(

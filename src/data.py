@@ -15,7 +15,6 @@ import pandas as pd
 from .config import (AKTIF_HARI, CUTOFF, DATA_DIR, DISIPLIN, H_RECENT, HORIZON,
                      MERGE_NODES, N_NEG_EDA, SEED, SPLIT)
 
-
 # ------------------------------------------------------------------ loading
 def load_data(data_dir=DATA_DIR, merge: bool = False, disiplin=DISIPLIN):
     """Return (matches, nodes, edges) read from the committed CSV files.
@@ -65,18 +64,15 @@ def apply_merge(m, n, mapping, disc="MS"):
     e.insert(0, "discipline", disc)
     return m, n, e
 
-
 # ------------------------------------------------------------------ temporal helpers
 def split_dari(t):
     for nama, (a, b) in SPLIT.items():
         if pd.Timestamp(a) <= t <= pd.Timestamp(b):
             return nama
 
-
 def history(m, t):
     """All matches up to and including cutoff t. The ONLY legal source for features at t."""
     return m[m.date <= t]
-
 
 def history_edges(m, t):
     """Unique pairs met up to t, with match_count and last_date (undirected, u < v)."""
@@ -85,19 +81,16 @@ def history_edges(m, t):
              .agg(match_count=("date", "size"), last_date=("date", "max"))
              .reset_index())
 
-
 def active_players(m, t, aktif_hari=AKTIF_HARI):
     """Players with >= 1 match in (t - aktif_hari, t]."""
     w = m[(m.date <= t) & (m.date > t - pd.Timedelta(days=aktif_hari))]
     return set(w.node_a) | set(w.node_b)
-
 
 def positive_pairs(m, t, aktif, horizon=HORIZON):
     """Pairs of ACTIVE players that meet in (t, t + horizon]. Returns (positives, all_future_pairs)."""
     f = m[(m.date > t) & (m.date <= t + pd.Timedelta(days=horizon))]
     semua = set(zip(f.u, f.v))
     return {p for p in semua if p[0] in aktif and p[1] in aktif}, semua
-
 
 # ------------------------------------------------------------------ cutoff table (used by EDA)
 def tabel_cutoff(m, d="MS"):
@@ -117,7 +110,6 @@ def tabel_cutoff(m, d="MS"):
     out["rasio_neg_pos"] = np.where(out.positif > 0,
                                     (out.kandidat - out.positif) / out.positif.replace(0, np.nan), np.nan)
     return out
-
 
 # ------------------------------------------------------------------ sampled pairs (used by EDA)
 def contoh_pasangan(m, n, d="MS", n_neg=N_NEG_EDA, seed=SEED):

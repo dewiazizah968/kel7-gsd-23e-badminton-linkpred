@@ -1,4 +1,3 @@
-
 """Train-only imputation, log1p and standardisation for temporal snapshots."""
 from __future__ import annotations
 
@@ -18,7 +17,6 @@ from .config import (
     LOG1P_FEATURES,
 )
 
-
 def _transform_log(df: pd.DataFrame, columns):
     """Apply log1p to the specified non-negative features."""
     out = df.copy()
@@ -31,7 +29,6 @@ def _transform_log(df: pd.DataFrame, columns):
                 )
             out[col] = np.log1p(values)
     return out
-
 
 def _validate_feature_config():
     """Ensure feature groups match the configured node/pair features."""
@@ -56,7 +53,6 @@ def _validate_feature_config():
     ):
         raise ValueError("LOG1P_FEATURES must contain continuous features only")
 
-
 def _fit_scaler(df: pd.DataFrame, columns):
     """Calculate mean and standard deviation for continuous features."""
     selected = df[columns].astype(float)
@@ -71,7 +67,6 @@ def _fit_scaler(df: pd.DataFrame, columns):
     std = std.replace(0, 1.0).fillna(1.0)
 
     return mean.to_dict(), std.to_dict()
-
 
 def fit_preprocessor(records):
     """Fit imputation/scaling parameters using TRAIN cutoff records only.
@@ -141,7 +136,6 @@ def fit_preprocessor(records):
         "std_ddof": 0,
     }
 
-
 def transform_snapshot(record, stats):
     """Return a copied snapshot with preprocessed node and pair features."""
     out = dict(record)
@@ -186,7 +180,6 @@ def transform_snapshot(record, stats):
     out["pairs"] = pairs
 
     return out
-
 
 def save_stats(stats, path):
     """Save fitted preprocessing statistics as JSON."""

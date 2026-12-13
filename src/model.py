@@ -12,7 +12,6 @@ from torch_geometric.nn import SAGEConv
 
 from .config import NODE_FEATURES, PAIR_FEATURES
 
-
 class GraphSAGEEncoder(nn.Module):
     """Project node features and apply two mean-aggregator GraphSAGE layers."""
 
@@ -87,7 +86,6 @@ class GraphSAGEEncoder(nn.Module):
         )
 
         return h
-
 
 class MLPLinkDecoder(nn.Module):
     """Decode two node embeddings and pair features into raw logits."""
@@ -182,7 +180,6 @@ class MLPLinkDecoder(nn.Module):
         logits = self.lin2(h).squeeze(-1)
 
         return logits
-
 
 class GraphSAGEModel(nn.Module):
     """Full model: GraphSAGE Encoder + MLP Link Decoder."""
