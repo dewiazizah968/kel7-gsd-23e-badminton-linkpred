@@ -1,0 +1,31 @@
+peringkat_GraphSAGE,peringkat_LR,pemain_A,pemain_B,score,pernah_bertemu,bertemu_30_hari,daftar
+1,16,Jonatan CHRISTIE,Kunlavut VITIDSARN,0.92516696,True,tidak,seluruh kandidat
+2,15,Anders ANTONSEN,Kunlavut VITIDSARN,0.9241981,True,tidak,seluruh kandidat
+3,11,Jonatan CHRISTIE,Kenta NISHIMOTO,0.92102224,True,tidak,seluruh kandidat
+4,18,Kenta NISHIMOTO,Anders ANTONSEN,0.91986734,True,tidak,seluruh kandidat
+5,19,SHI Yu Qi,LU Guang Zu,0.918652,True,tidak,seluruh kandidat
+6,49,SHI Yu Qi,Kodai NARAOKA,0.9182935,True,tidak,seluruh kandidat
+7,55,Lakshya SEN,Kunlavut VITIDSARN,0.9181362,True,tidak,seluruh kandidat
+8,89,Kunlavut VITIDSARN,LU Guang Zu,0.9173482,True,tidak,seluruh kandidat
+9,1,CHOU Tien Chen,Viktor AXELSEN,0.9172461,True,tidak,seluruh kandidat
+10,14,Jonatan CHRISTIE,Anders ANTONSEN,0.916205,True,tidak,seluruh kandidat
+11,30,LOH Kean Yew,Christo POPOV,0.9143462,True,tidak,seluruh kandidat
+12,86,Kenta NISHIMOTO,Kunlavut VITIDSARN,0.9142357,True,tidak,seluruh kandidat
+13,81,Lakshya SEN,LI Shi Feng,0.9139184,True,tidak,seluruh kandidat
+14,78,Koki WATANABE,LI Shi Feng,0.9138367,True,tidak,seluruh kandidat
+15,56,SHI Yu Qi,Kunlavut VITIDSARN,0.91368335,True,tidak,seluruh kandidat
+2734,3563,Alwi FARHAN,Yohanes Saut MARCELLYNO,0.7262106,False,tidak,belum pernah bertemu
+2759,3344,Alwi FARHAN,Christian ADINATA,0.71726763,False,tidak,belum pernah bertemu
+2768,7268,Moh. Zaki UBAIDILLAH,Alex LANIER,0.7157581,False,tidak,belum pernah bertemu
+2775,6805,HU Zhe An,Moh. Zaki UBAIDILLAH,0.7135478,False,tidak,belum pernah bertemu
+2786,5781,Moh. Zaki UBAIDILLAH,ZHU Xuan Chen,0.710538,False,tidak,belum pernah bertemu
+2787,8707,Moh. Zaki UBAIDILLAH,Kunlavut VITIDSARN,0.7104798,False,tidak,belum pernah bertemu
+2790,9800,Alwi FARHAN,ZHU Xuan Chen,0.71032095,False,tidak,belum pernah bertemu
+2794,3730,Alwi FARHAN,Anthony Sinisuka GINTING,0.7095015,False,tidak,belum pernah bertemu
+2798,4002,Moh. Zaki UBAIDILLAH,Jonatan CHRISTIE,0.70856047,False,tidak,belum pernah bertemu
+2799,4625,Christo POPOV,Alex LANIER,0.70843726,False,tidak,belum pernah bertemu
+2800,10480,Alwi FARHAN,DONG Tian Yao,0.70833564,False,ya,belum pernah bertemu
+2804,7365,Alwi FARHAN,WANG Zi Jun,0.70767415,False,tidak,belum pernah bertemu
+2812,5992,Alwi FARHAN,LIU Liang,0.7062525,False,tidak,belum pernah bertemu
+2820,12473,Moh. Zaki UBAIDILLAH,LIN Chun-Yi,0.7046721,False,tidak,belum pernah bertemu
+2822,7269,ZHU Xuan Chen,Alex LANIER,0.7045802,False,tidak,belum pernah bertemu
